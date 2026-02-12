@@ -1,0 +1,553 @@
+@charset "UTF-8";
+
+/* CSSfont-family: 'Titillium Web', sans-serif; Document */
+
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap');
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #270225;
+}
+.bg {
+    background-color: #130112;
+}
+.container {
+    width: 75%;
+    margin: 0 auto;
+}
+.hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hdr ul {
+    display: flex;
+    gap: 1.25em;
+}
+.hdr ul li {
+    text-decoration: none;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+    color: white;
+}
+.hdr ul a {
+    text-decoration: none;
+    list-style: none;
+}
+.hdr img {
+    max-width: 80%;
+    padding: 10px 0;
+}
+
+/*------------END HEADER - START SEC 1--------------*/
+
+.sec1 {
+    background-color: #270225;
+}
+.section1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.sx {
+    max-width: 50%;
+    padding-right: 30px
+}
+.dx {
+    max-width: 50%;
+    padding-left: 30px;
+}
+.sx p,
+.sx h1 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 3em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 5px;
+}
+.btn {
+    border: solid 4px white;
+    padding: 15px 30px;
+    font-family: 'Titillium Web', sans-serif;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 3em;
+    border-radius: 12px;
+}
+.btn:hover {
+    color: #270225;
+    padding: 13px 28px;
+    background-color: #FDD8FB;
+    border: solid 4px #130112;
+}
+.dx img {
+    max-width: 100%;
+    border-radius: 3em;
+    border: solid 1px #3A0337;
+}
+
+/*--------------END SEC 1 - START SEC 2----------------*/
+
+.sec2 {
+    background-image: url(../IMG/Dtii6yKV4AEDC4y.jpg);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+}
+.sec2 p {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 3em;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 5px;
+    text-align: center;
+    padding: 50px 0;
+    margin: 0px;
+}
+
+/*--------------END SEC 2 - START SEC 3----------------*/
+
+.sec3 {
+    background-color: #270225;
+    background-image: url(ESAME INFO/IMG/luna.jpeg);
+}
+.section3 {
+    display: flex;
+    justify-content: space-between;
+    padding: inherit;
+    padding: 50px 0;
+}
+.sx3 {
+    max-width: 50%;
+    padding-right: 30px;
+}
+.dx3 {
+    max-width: 100%;
+    padding-left: 30px;
+}
+.sx3 p {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 4em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 2px;
+}
+.dx3 img {
+    max-width: 130%;
+    border-radius: 3em;
+    border: solid 1px #3A0337;
+}
+
+/*--------------END SEC 3 - START SEC 4----------------*/
+
+.sec4 {
+    background-color: #270225;
+    background-image: url(ESAME INFO/IMG/luna.jpeg);
+}
+.section4 {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 4em;
+}
+.sx4 {
+    max-width: 50%;
+    padding-right: 30px;
+    padding-top: 30px;
+}
+.dx4 {
+    max-width: 100%;
+    padding-left: 30px;
+    padding-top: 30px;
+}
+.sx4 p {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 4em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 2px;
+}
+.dx4 img {
+    max-width: 130%;
+    border-radius: 3em;
+    border: solid 1px #3A0337;
+    width: 50em;
+    height: 40em;
+}
+
+/*--------------END SEC 4 - START MAPS----------------*/
+
+.divmaps1 {
+    max-width: 100%;
+}
+.divmaps1 img {
+    width: 100%;
+}
+
+/*--------------END MAPS - START HIGHLIGHTS----------------*/
+
+#Highlights {
+    max-width: 80%;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-top: 50px;
+}
+.immaginegalleria img {
+    width: 20em;
+    height: 20em;
+}
+
+/*--------------END HIGHLIGHTS  - START TOUR ----------------*/
+
+.sec1tour {
+    background-color: #270225;
+}
+.section1tour {
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 0;
+}
+.sxtour {
+    max-width: 50%;
+    padding-right: 30px
+}
+.dxtour {
+    width: 70%;
+    padding-left: 30px;
+}
+.sxtour p,
+.sxtour h1 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 3em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 5px;
+}
+.btntour {
+    border: solid 4px white;
+    padding: 15px 30px;
+    font-family: 'Titillium Web', sans-serif;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 3em;
+    border-radius: 12px;
+}
+.btntour:hover {
+    color: #270225;
+    padding: 13px 28px;
+    background-color: #FDD8FB;
+    border: solid 4px #130112;
+}
+.dxtour img {
+    width: 100%;
+    border-radius: 3em;
+    border: solid 1px #3A0337;
+}
+
+/*--------------END TOUR - START EVENTI ----------------*/
+
+table {
+    border: solid 11px #3A0337;
+    width: 100%;
+    color: #130112;
+    background-color: #FDD8FB;
+    font-family: 'Titillium Web', sans-serif;
+}
+tr {
+    border: 3px solid #3A0337;
+    font-size: 1em;
+}
+th {
+    border: 3px solid #3A0337;
+    font-size: 1em;
+    padding: 50px;
+}
+
+
+/*--------------END tour  - START shop ----------------*/
+
+.sec-5{
+    font-family: 'Titillium Web', sans-serif;
+}
+.sec-5 .titolo {
+    font-size:5em;
+    color: #fff;
+    letter-spacing: 5px;
+}
+.sec-5 .testo {
+    color: #fff;
+    margin: 100px 0;
+    font-size: 2em;
+}
+.box-cont {
+    display: flex;
+    justify-content: space-between;
+}
+.b1 {
+    background-image: url(../IMG/luna.jpeg);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    border-radius: 50px;
+}
+.b2 {
+    background-image: url(../IMG/REDROT.jpeg);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    border-radius: 50px;
+}
+.b3 {
+    background-image: url(../IMG/alreadydead.jpeg);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    border-radius: 50px;
+}
+.sec-5 a {
+    padding: 100px 150px;
+    text-align: center;
+    font-size: 1em;
+    color: #fff;
+    text-decoration: none;
+}
+/*-----------TIKET PAGE--------------*/
+.sec-t{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+
+}
+.moduloticket{
+    background: rgb(192,0,255);
+background: linear-gradient(180deg, rgba(192,0,255,1) 0%, rgb(120, 78, 206) 100%);
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: -10px 10px 20px rgba(255, 255, 255, 0.6);
+}
+.moduloticket input , .moduloticket select{
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    border: solid 2px #000;
+    font-family:'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+
+}
+.moduloticket p{
+    margin: 10px 0;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+.t-eta{
+    display: inline-block;
+    font-size: 1em !important;
+}
+.mail{
+    width: 100%;
+}
+/*----------------CONTACT PAGE---------------*/
+.sec-cont{
+    margin-top: -5px;
+    position: relative;
+}
+
+.sec-cont a{
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    padding: 10px 30px;
+    color: #fff;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+.sec-cont a:hover{
+    background-color: black;
+    font-size: 3em;
+    transition: 1s;
+}
+/*-----------------------servicd----------------------*/
+.service a {
+    color:rgba(192,0,255,1);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-decoration: none;
+}
+.service h2{
+    color:rgb(167, 100, 189);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    text-align: center;
+}
+
+/*-----------------------account----------------------*/
+.account{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.account b {
+    color:rgb(167, 100, 189);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.account p {
+    color:rgb(195, 183, 199);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+}
+.acc a{
+    color:rgba(192,0,255,1);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-decoration: none;
+}
+/*--------------------------cerca servizi-------------------------*/
+.cerca h1{
+    color:rgb(167, 100, 189);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: center;
+}
+.modd{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color:rgb(31, 1, 41);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+}
+.modd input{
+    width: 500px;
+}
+.modd button{
+    border: solid 4px white;
+    padding: 5px 15px;
+    font-family: 'Titillium Web', sans-serif;
+    color: rgb(73, 6, 102);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1em;
+    border-radius: 12px;
+}
+.cerca a{
+    color:rgba(192,0,255,1);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-decoration: none;
+}
+/*--------------------------management-------------------------*/
+
+.management h2 {
+    color:rgb(195, 183, 199);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-align: center;
+}
+.mana a {
+    color:rgba(192,0,255,1);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-decoration: none;
+}
+.mana {
+    margin-top: 25px;
+}
+.bottoneinvia {
+    background-color: #e99be5;
+}
+.btn1:hover {
+    color: #c290bf;
+    background-color: #550851;
+    border: solid 2px #a273a0;
+}
+/*--------------------------cancellaservizio-------------------------*/
+
+.cancella h2 {
+    color:rgb(195, 183, 199);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-align: center; 
+}
+.btn2{
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    border: solid 2px #000;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+}
+.btn2:hover {
+    color: #c290bf;
+    background-color: #550851;
+    border: solid 2px #a273a0;
+}
+
+/*--------------------------serviziocancellato-------------------------*/
+
+.servcanc h2{
+    color:rgb(195, 183, 199);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 4em;
+    font-weight: 700;
+    text-align: center; 
+}
+.servcanc a {
+    color:rgba(192,0,255,1);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1em;
+    font-weight: 700;
+    text-decoration: none;
+}
+/*--------------------------serviziocancellato-------------------------*/
+
+.servicedet h2{
+    color:rgb(250, 250, 250);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    text-align: center;
+}
+.servicedet p{
+    color:rgb(169, 144, 236);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 0.8em;
+    font-weight: 700;
+    text-align: center;
+    margin-top: -7px;
+}
+.servicedet {
+    color:rgb(250, 250, 250);
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 1.2em;
+    font-weight: 700;
+    text-align: center;
+}
